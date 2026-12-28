@@ -1,6 +1,6 @@
 # Design Orchard LLC
 
-> The legal and operating root for a creative-technology ecosystem built around research, software, design, preservation, and deliberate release.
+> The legal and operating company for a creative-technology ecosystem built around research, software, design, preservation, and deliberate release.
 
 **Public company surface** · **Evidence before claims** · **Private machinery stays private**
 
@@ -8,13 +8,14 @@
 
 | Surface | Role |
 | --- | --- |
-| `Design Orchard LLC` | Legal and operating company |
-| `🌴 Design Orchard™` | Public ecosystem brand |
-| `🏝️ Design Orchard℠` | Service surface |
-| `DrMarchand’s Laboratory` | Research, software, experimentation, and technical operations |
-| `KEJ Studio` | Creative production, design, media, and client work |
+| Design Orchard LLC | Legal and operating company |
+| Design Orchard | Compact public company presentation |
+| Design Orchard™ | Company-branded goods |
+| Design Orchard℠ | Company-branded services |
+| DrMarchand’s Laboratory | Computing, computer business, research, development and software |
+| KEJ Studio | Graphic design and creative production |
 
-DrMarchand’s Laboratory and KEJ Studio are sibling operating lanes under Design Orchard LLC. Their tools and records may connect without collapsing into one namespace.
+DrMarchand’s Laboratory and KEJ Studio are sibling DBAs under Design Orchard LLC. Their tools and records may connect without collapsing into one namespace.
 
 ## Operating model
 
@@ -37,10 +38,11 @@ Internal operating doctrine belongs in private repositories or controlled storag
 
 ## Repository guide
 
-- [`ARCHITECTURE.md`](ARCHITECTURE.md) - current public ecosystem relationships.
-- [`BUSINESS-STRUCTURE.md`](BUSINESS-STRUCTURE.md) - legal root and sibling operating lanes.
-- [`NOTICE`](NOTICE) - attribution and repository notices.
-- [`LICENSE`](LICENSE) - repository license terms.
+- [ARCHITECTURE.md](ARCHITECTURE.md) - current public ecosystem relationships.
+- [BUSINESS-STRUCTURE.md](BUSINESS-STRUCTURE.md) - legal root, DBA lanes, and attribution routing.
+- [ATTRIBUTION-AND-BRAND-DISPLAY-STANDARD.md](ATTRIBUTION-AND-BRAND-DISPLAY-STANDARD.md) - owner-approved controlled standard.
+- [NOTICE](NOTICE) - repository notices and copyright boundary.
+- [LICENSE](LICENSE) - repository license terms.
 
 ## Release rule
 
@@ -62,4 +64,4 @@ Work-specific authorship, copyright, licensing, and publication records control 
 
 ## Brand display
 
-Use [BRAND_DISPLAY_STANDARD.md](BRAND_DISPLAY_STANDARD.md) for current ™ / ℠ placement, legal-name formatting, and internal-system naming.
+Use [ATTRIBUTION-AND-BRAND-DISPLAY-STANDARD.md](ATTRIBUTION-AND-BRAND-DISPLAY-STANDARD.md) as the current authority. [BRAND_DISPLAY_STANDARD.md](BRAND_DISPLAY_STANDARD.md) remains as a compatibility entry point.
