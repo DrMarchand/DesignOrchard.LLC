@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b24">
+  <meta name="description" content="Design Orchard LLC connects creative production, software, and operational design through two distinct operating branches.">
+  <link rel="canonical" href="https://designorchard.net/">
+  <title>Design Orchard | Design from the Ground, Up</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --forest: #102b24;
+      --forest-2: #1d4034;
+      --leaf: #a8c7a0;
+      --paper: #f4f1e8;
+      --card: #fffdf7;
+      --ink: #18251f;
+      --muted: #65736b;
+      --line: rgba(16,43,36,.16);
+      --radius: 1.5rem;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.55; }
+    a { color: inherit; }
+    .shell { width: min(1120px, calc(100% - 2.5rem)); margin-inline: auto; }
+    .topbar { background: var(--forest); color: #f8f6ee; }
+    .topbar-inner { min-height: 4.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .wordmark { color: inherit; text-decoration: none; font-size: 1.15rem; font-weight: 750; letter-spacing: -.035em; }
+    .legal-root { color: #c5d3c9; font-size: .82rem; }
+    .status { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; padding: .4rem .8rem; color: #e6eee5; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+    .status::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: var(--leaf); }
+    .hero { padding: clamp(5rem, 11vw, 9rem) 0 5rem; background: radial-gradient(ellipse at 85% 12%, rgba(168,199,160,.2), transparent 38%), var(--forest); color: #f8f6ee; }
+    .eyebrow { color: var(--leaf); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 850px; margin: 1.1rem 0 1.5rem; font-size: clamp(3.5rem, 9vw, 7.6rem); line-height: .94; letter-spacing: -.075em; font-weight: 760; }
+    h1 span { color: var(--leaf); }
+    .hero-copy { max-width: 640px; color: #d6e0d8; font-size: clamp(1.05rem, 2vw, 1.28rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .75rem 1.15rem; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; color: #fff; text-decoration: none; font-weight: 650; }
+    .button.primary { background: var(--leaf); border-color: var(--leaf); color: var(--forest); }
+    .overview { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin-top: 3.5rem; }
+    .overview div { padding: 1rem; border: 1px solid rgba(255,255,255,.18); border-radius: 1rem; background: rgba(255,255,255,.045); }
+    .overview small { display: block; color: #aebfb3; font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; }
+    .overview strong { display: block; margin-top: .25rem; font-size: .98rem; }
+    section { padding: 5.5rem 0; }
+    .section-head { max-width: 680px; margin-bottom: 2rem; }
+    .section-head .eyebrow { color: #587a5d; }
+    h2 { margin: .55rem 0 .8rem; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1; letter-spacing: -.06em; }
+    .section-head p { color: var(--muted); font-size: 1.08rem; }
+    .branches { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .branch { min-height: 310px; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.5rem, 4vw, 2.5rem); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+    .branch-mark { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 1rem; background: #e5eddf; color: var(--forest); font-size: 1.4rem; }
+    .branch h3 { margin: 1.2rem 0 .45rem; font-size: 1.8rem; letter-spacing: -.04em; }
+    .branch p { max-width: 440px; color: var(--muted); }
+    .branch a { margin-top: auto; padding-top: 1.2rem; color: #315b43; font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: .25rem; }
+    .ecosystem { background: #e9e9dc; }
+    .systems { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; }
+    .system { padding: 1.2rem; border: 1px solid var(--line); border-radius: 1rem; background: rgba(255,253,247,.72); }
+    .system .symbol { font-size: 1.35rem; }
+    .system strong { display: block; margin-top: .5rem; }
+    .system span { color: var(--muted); font-size: .9rem; }
+    footer { padding: 2.5rem 0; background: var(--forest); color: #dce5dc; }
+    .footer-inner { display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; }
+    footer p { margin: .25rem 0; color: #b9c8bd; font-size: .88rem; }
+    footer a { color: #e4eee2; }
+    :focus-visible { outline: 3px solid #c5dfad; outline-offset: 4px; }
+    @media (max-width: 760px) {
+      .topbar-inner { align-items: flex-start; flex-direction: column; padding-block: 1rem; }
+      .overview, .systems { grid-template-columns: repeat(2, 1fr); }
+      .branches { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (max-width: 420px) {
+      .overview, .systems { grid-template-columns: 1fr 1fr; }
+      .shell { width: min(100% - 1.5rem, 1120px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div>
+        <a class="wordmark" href="/" aria-label="Design Orchard home">Design Orchard</a>
+        <div class="legal-root">Design Orchard LLC · Root System</div>
+      </div>
+      <span class="status">Preview · In Development</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="eyebrow">A company built to connect disciplines</div>
+        <h1 id="hero-title">Ideas take<br><span>root here.</span><br>Systems make<br>them grow.</h1>
+        <p class="hero-copy">Design Orchard connects creative production, software, and operational design through one shared foundation.</p>
+        <div class="actions">
+          <a class="button primary" href="#branches">Explore the branches</a>
+          <a class="button" href="https://atlas.designorchard.net/">Explore Atlas ↗</a>
+        </div>
+        <div class="overview" aria-label="Company structure">
+          <div><small>Legal root</small><strong>Design Orchard LLC</strong></div>
+          <div><small>Public identity</small><strong>Design Orchard</strong></div>
+          <div><small>Software branch</small><strong>DrMarchand’s Laboratory</strong></div>
+          <div><small>Creative branch</small><strong>KEJ Studio</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="branches" aria-labelledby="branches-title">
+      <div class="shell">
+        <div class="section-head">
+          <div class="eyebrow">Operating branches</div>
+          <h2 id="branches-title">One root.<br>Two clear branches.</h2>
+          <p>Distinct disciplines, shared company foundation. Each branch has its own work, public identity, and destination.</p>
+        </div>
+        <div class="branches">
+          <article class="branch">
+            <div class="branch-mark" aria-hidden="true">⚛︎</div>
+            <h3>DrMarchand’s Laboratory</h3>
+            <p>Software architecture, engineering, research, automation, and technical systems.</p>
+            <a href="https://drmarchandslaboratory.com/">Enter the Laboratory ↗</a>
+          </article>
+          <article class="branch">
+            <div class="branch-mark" aria-hidden="true">✳</div>
+            <h3>KEJ Studio</h3>
+            <p>Graphic design, print, publishing, visual systems, and creative production.</p>
+            <a href="https://kejstudio.com/">Visit KEJ Studio ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ecosystem" aria-labelledby="ecosystem-title">
+      <div class="shell">
+        <div class="section-head">
+          <div class="eyebrow">Beneath the canopy</div>
+          <h2 id="ecosystem-title">The machinery stays underneath.</h2>
+          <p>The public experience stays simple while supporting systems preserve relationships, execution, navigation, and knowledge.</p>
+        </div>
+        <div class="systems">
+          <div class="system"><div class="symbol" aria-hidden="true">⚙︎</div><strong>Nɛuro-Forge Engine</strong><span>Execution and orchestration</span></div>
+          <div class="system"><div class="symbol" aria-hidden="true">🗺️</div><strong>Atlas</strong><span>Relationships and structured context</span></div>
+          <div class="system"><div class="symbol" aria-hidden="true">∞</div><strong>DrMarchand’s OS™</strong><span>Presentation, navigation and lifecycle</span></div>
+          <div class="system"><div class="symbol" aria-hidden="true">📚</div><strong>DrMarchand’s Library</strong><span>Knowledge, records and provenance</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <div>
+        <strong>Design Orchard</strong>
+        <p>Ideas take root here. Systems make them grow.</p>
+      </div>
+      <div>
+        <p>© 2026 Joseph Kyle Marchand → © Design Orchard LLC</p>
+        <p>Company-wide attribution · <a href="https://designorchard.net/">designorchard.net</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
