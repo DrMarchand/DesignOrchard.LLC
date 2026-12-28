@@ -42,6 +42,7 @@ Internal operating doctrine belongs in private repositories or controlled storag
 - [BUSINESS-STRUCTURE.md](BUSINESS-STRUCTURE.md) - legal root, DBA lanes, and attribution routing.
 - [ATTRIBUTION-AND-BRAND-DISPLAY-STANDARD.md](ATTRIBUTION-AND-BRAND-DISPLAY-STANDARD.md) - owner-approved controlled standard.
 - [NOTICE](NOTICE) - repository notices and copyright boundary.
+- [Public Web Attribution Display Audit](Reports/PUBLIC-WEB-ATTRIBUTION-DISPLAY-AUDIT-2026-12-28.md) - observed public-page display mismatches and deployment-source follow-up.
 - [LICENSE](LICENSE) - repository license terms.
 
 ## Release rule
